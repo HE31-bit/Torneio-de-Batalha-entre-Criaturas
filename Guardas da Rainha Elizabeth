@@ -1,0 +1,53 @@
+using System;
+using System.Collections.Generic;
+
+class Personagens
+{
+  public string nome;
+  public int vida;
+  public int ataque;
+  public int defesa;
+
+  public Personagens (string n, string v, string a, string d)
+  {
+    nome = n;
+    vida = v;
+    ataque = a;
+    defesa = d;
+  }
+
+  public void atacar()
+  {
+
+  }
+
+  public void receberDano()
+  {
+
+  }
+
+}
+
+class pirotecnica : Personagens
+{
+
+}
+
+class armboreiro : Personagens
+{
+
+}
+
+class vampiro : Personagens
+{
+
+}
+
+
+class Program
+{
+    public void Main()
+    {
+
+    }
+}
