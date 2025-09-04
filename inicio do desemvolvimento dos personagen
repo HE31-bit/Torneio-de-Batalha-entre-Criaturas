@@ -1,0 +1,124 @@
+using System;
+using System.Collections.Generic;
+
+public class Random
+{
+    public Random()
+  {
+      
+    Random rng = new Random(); // Cria um objeto Random 
+
+  }
+}
+public class Personagens
+{
+  public string nome; // nome do personagem
+  public int vida; // vida do personagem
+  public int ataque; // ataque do personagem
+  public int defesa; // defesa do personagem
+
+  // Construtor
+  public Personagens (string n, int v, int a, int d)
+  {
+    nome = n; 
+    vida = v;
+    ataque = a;
+    defesa = d;
+  }
+
+  // Métodos
+  public virtual void Habilidade()
+  {
+    Console.WriteLine("Habilidade do personagem"); // mensagem generica
+  }
+  public virtual void atacar()
+  {
+    Console.WriteLine("Atacar"); // mensagem generica
+  }
+
+  public virtual void receberDano()
+  {
+    Console.WriteLine("Receber dano"); // mensagem generica
+  }
+
+}
+
+public class pirotecnica : Personagens
+{
+public pirotecnica (string n, int v, int a, int d) : base(n, v, a, d)
+  {
+    nome = n;
+    vida = 850;
+    ataque = 5;
+    defesa = 0;
+  }
+
+  
+  public override void Habilidade()
+  {
+     // dobrar o dano do ataque 
+  }
+  public override void atacar()
+  {
+    // soltar um foguete
+  }
+
+  public override void receberDano()
+  {
+
+  }
+}
+public class armboreiro : Personagens
+{
+public armboreiro (string n, int v, int a, int d) : base(n, v, a, d){
+  nome = n;
+  vida = 900;
+  ataque = 10;
+  defesa = 40;
+}
+  public override void Habilidade()
+  {
+    // comer um cogumelo receber um buff
+  }
+  public override void atacar()
+  {
+   // se der critico atordoa o inimigo e diminui sua preciçao
+  }
+
+  public override void receberDano()
+  {
+
+  }
+}
+
+public class briard : Personagens
+{
+public briard (string n, int v, int a, int d) : base(n, v, a, d){
+  nome = n;
+  vida = 1100;
+  ataque = 7;
+  defesa = 20;
+} 
+  public override void Habilidade()
+  {
+    // se cura ou reduzir a defesa(escolha kleissom do futuro) 
+  }
+  public override void atacar()
+  {
+   // rouba vida baseado em % ou tomar dano caso o numero saia impar
+  }
+
+  public override void receberDano()
+  {
+
+  }
+}
+
+
+class Program
+{
+  public static void Main (string[] args)
+    {
+
+    }
+}
